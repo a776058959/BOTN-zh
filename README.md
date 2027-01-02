@@ -1,10 +1,26 @@
-工具版本: 1.7.1
+工具版本: 1.7.2
 
 # BOTN 简体中文汉化 · 译文表与工具仓库
 
 本仓库提供《Breeders of the Nephelym》简体中文汉化工具与译文表更新源。
 
-## v1.7.1 更新（2027-01-02）
+## v1.7.2 更新（2027-01-02）
+
+**新一批翻译（纯新增，旧条目零改动）**
+
+- 译文表 `2027-01-02.05`，共 **18,272 条**（较 v1.7.1 的 18,196 条新增 76 条，无修改、无删除）。
+- 15 道新食物名称/复数与 `Recipe: …` 配方键：Riskrem 奶油浆果饭、Blueberry Lemon Scone 蓝莓柠檬司康、Candied Fruit 糖渍水果、Cinnamon Pastry 肉桂糕点、Dense Protein Bar 高蛋白营养棒、Fresh Salad 鲜蔬沙拉、Fried Mushroom Skewer 炸蘑菇串、Fried Squash with Saffron 藏红花煎南瓜、Green Tea 绿茶、Lingonberry Jam Tart 越橘果酱挞、Potato Leek Quiche 土豆韭葱乳蛋饼、Rhubarb Almond Cake 大黄杏仁蛋糕、Shio Ramen 盐味拉面、Sunchoke Hazelnut Sauté 榛子香炒菊芋、Tainted Grog 污秽格罗格酒。
+- 7 句新食物效果说明（含标点/拼写/重音兜底共 10 条），例如肉桂糕点充能、精致蛋糕的精英品味、甜点爱意传给后代、果香糖分冲击、咸香碳水奔跑、暖茶冥想、酥炸菊芋榛子补水。
+- `Mega Slime` / `Giant Slime` 巨型史莱姆、`Lonely Giant Slime` 孤独的巨型史莱姆、`Demonic Force` 恶魔力量、`Mysterious Demonic Force` 神秘的恶魔力量、`Zzzzz...` 呼噜噜……、`English` 英语、`Food`/`Foods` 食物、`Everyone has infinite lust.` 所有人都拥有了无限性欲。、`Everyone has infinite spirit` 所有人都拥有了无限灵力。
+- 通用模板 `+1 {0}`（`+1 Keystone` → +1 基石）与 `Recipe: {0}`（配方：…）；引擎 DLL 未改动。
+
+**工具 v1.7.2**
+
+- 修复【采集未翻译】误吞独立名称：`Mega Slime`、`Food` 恰好是已知长句的开头，旧版会把它们当作打字机碎片。现改为先归并出最长观测候选，再剔除精确已知、模板已覆盖和只差 1–3 字节的未打完前缀。
+
+---
+
+## v1.7.1 更新（2027-01-02，历史记录）
 
 **显示修复（主要针对 767-12）**
 
@@ -32,7 +48,7 @@
 
 | 游戏版本 | 使用工具 | 代理 DLL |
 |---|---|---|
-| 767-12（普通版 / NoAVX 版） | `BOTN汉化工具.exe`（v1.7.1，CPUI 纯 CPU 渲染） | `XInput1_4.dll` |
+| 767-12（普通版 / NoAVX 版） | `BOTN汉化工具.exe`（v1.7.2，CPUI 纯 CPU 渲染） | `XInput1_4.dll` |
 | 767-10（含普通版 / NoAVX 版，exe 内嵌 Build 767-9） | `BOTN汉化工具_v1.5.exe`（v1.5，CPUI 纯 CPU 渲染） | `XInput1_4.dll` |
 | 0.766.4 / 0.766.1 / 0.761.13（Steam 老版） | `BOTN汉化工具_v1.4.exe`（v1.4）或 [v1.4 Release](https://github.com/a776058959/BOTN-zh/releases/tag/v1.4) | `X3DAudio1_7.dll` |
 
@@ -42,12 +58,12 @@
 
 | 文件 | 用途 |
 |---|---|
-| `BOTN汉化工具.exe` | v1.7.1 单文件工具，适用于 767-12；内置 767-12 引擎与译文表（2027-01-02.04，18,196 条） |
+| `BOTN汉化工具.exe` | v1.7.2 单文件工具，适用于 767-12；内置 767-12 引擎与译文表（2027-01-02.05，18,272 条） |
 | `BOTN汉化工具_v1.5.exe` | v1.5 单文件工具，保留给 767-10 |
 | `BOTN汉化工具_v1.4.exe` | v1.4 单文件工具，保留给 766.4 / 766.1 / 761.13 |
 | `hx_zh.tsv` | 译文表本体（英文<TAB>中文，`#` 开头为注释）。工具从更新源拉取此表 |
 | `hx_update.txt` | 更新源地址示例，一行一个网址 |
-| `说明.txt` | v1.7.1 使用说明 |
+| `说明.txt` | v1.7.2 使用说明 |
 | `汉化避坑指南.md` | 技术实现档案 |
 
 ## 安装步骤
